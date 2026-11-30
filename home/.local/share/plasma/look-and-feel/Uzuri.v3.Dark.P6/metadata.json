@@ -1,0 +1,39 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "zayronxio@gmail.com",
+                "Name": "zayronxio"
+            }
+        ],
+        "Category": "",
+        "ServiceTypes": [
+            "Plasma/LookAndFeel"
+        ],
+        "Description": "",
+        "Id": "Uzuri.v3.Dark.P6",
+        "License": "GPLv3+",
+        "Name": "Uzuri v3 Dark Plasma6",
+        "Website": ""
+        },
+        "X-KPackage-Dependencies": [
+        "kns://colorschemes.knsrc/api.kde-look.org/1851730",
+        "kns://plasma-themes.knsrc/api.kde-look.org/1980674",
+        "kns://plasma-themes.knsrc/api.kde-look.org/2023421",
+        "kns://aurorae.knsrc/api.kde-look.org/2087472",
+        "kns://icons.knsrc/api.kde-look.org/2001728",
+        "kns://plasmoids.knsrc/api.kde-look.org/2161461",
+        "kns://wallpaper.knsrc/api.kde-look.org/2115733",
+        "kns://xcursor.knsrc/api.kde-look.org/2083798",
+        "kns://plasmoids.knsrc/api.kde-look.org/2136321",
+        "kns://plasmoids.knsrc/api.kde-look.org/2136299",
+        "kns://plasmoids.knsrc/api.kde-look.org/2136329",
+        "kns://plasmoids.knsrc/api.kde-look.org/2141133",
+        "kns://plasmoids.knsrc/api.kde-look.org/2142681",
+        "kns://wallpaper.knsrc/api.kde-look.org/2099238",
+        "kns://wallpaper.knsrc/api.kde-look.org/2115733",
+        "kns://wallpaper.knsrc/api.kde-look.org/2115733",
+        "kns://wallpaper.knsrc/api.kde-look.org/2113360"
+         ]
+         }

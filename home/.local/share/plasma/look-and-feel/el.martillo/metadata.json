@@ -1,0 +1,21 @@
+{
+	"KPlugin": {
+		"Authors": [
+			{
+				"Email": "alenationvibes@gmail.com",
+				"Name":"AleNationVibes"
+			}
+		],
+		"Category": "",
+		"Description": "Es el Martillo",
+		"Id": "el.martillo",
+		"License": "GPLv3",
+		"Name": "El Martillo Real",
+		"ServiceTypes": ["Plasma/LookAndFeel"],
+		"Version": "1.0",
+		"Website": "https://nirantar.rf.gd"
+	},
+	"Keywords": "Desktop;Workspace;Appearance;Look and Feel;Logout;Lock;Suspend;Shutdown;Hibernate;",
+	"X-KDE-ParentApp": "",
+	"X-Plasma-MainScript": "defaults"
+}

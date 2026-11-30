@@ -1,0 +1,19 @@
+[Desktop Entry]
+Name=Task Manager with tweaks
+
+Type=Service
+Icon=org.kde.plasma.taskmanager
+X-KDE-ParentApp=
+X-KDE-ServiceTypes=Plasma/Applet
+
+X-KDE-PluginInfo-Name=org.kde.plasma.taskmanagertweaks
+X-KDE-PluginInfo-Version=0.6
+X-KDE-PluginInfo-Category=Windows and Tasks
+X-KDE-PluginInfo-License=GPL-2.0+
+X-KDE-PluginInfo-EnabledByDefault=true
+X-Plasma-API=declarativeappletscript
+X-Plasma-Provides=org.kde.plasma.multitasking
+
+X-Plasma-MainScript=ui/main.qml
+
+

@@ -1,0 +1,28 @@
+[AdaptiveTransparency]
+enabled=true
+
+[ContrastEffect]
+contrast=0.2
+enabled=false
+intensity=1.4
+saturation=10
+
+[Desktop Entry]
+Comment=Tahoe-resembling, dark theme for plasma, tinted clay
+Name=int_clay-dark
+X-KDE-PluginInfo-Author=int
+X-KDE-PluginInfo-Category=
+X-KDE-PluginInfo-Depends=
+X-KDE-PluginInfo-Email=int
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-License=GPL 3.0
+X-KDE-PluginInfo-Name=int_clay-dark
+X-KDE-PluginInfo-Version=0.9.1
+X-KDE-PluginInfo-Website=https://github.com
+X-Plasma-API=5.0
+
+[Wallpaper]
+defaultFileSuffix=.jpeg
+defaultHeight=2160
+defaultWallpaperTheme=int-wallpaper
+defaultWidth=3840

@@ -1,0 +1,31 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "cmpopp2@gmail.com",
+                "Name": "Connor Popp"
+            }
+        ],
+        "Category": "Application Launchers",
+        "Description": "A fullscreen customizable launcher with application directories and krunner-like search",
+        "Description[de]": "Ein konfigurierbarer Fullscreen Launcher mit Anwendungsordnern und einer Krunner-artigen Suche",
+        "Description[ro]": "Un launcher pe tot ecranul customizabil cu aplcații, directoare și căutare care arată ca krunner",
+        "Description[ru]": "Полноэкранный настраиваемый лаунчер с директориями програм и поиском в стиле KRunner",
+        "Description[uk]": "Повноекранний налаштовуваний лаунчер з теками програм та пошуком у стилі KRunner",
+        "Icon": "start-here-kde",
+        "Id": "P-Connor.PlasmaDrawer",
+        "Name": "Plasma Drawer",
+        "Name[de]": "Plasma Drawer",
+        "Name[ro]": "Plasma Drawer",
+        "Name[ru]": "Plasma Drawer",
+        "Name[uk]": "Plasma Drawer",
+        "ServiceTypes": [
+            "Plasma/Applet"
+        ],
+        "Version": "1.5",
+        "Website": "https://github.com/p-connor/plasma-drawer"
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml",
+    "X-Plasma-Provides": "org.kde.plasma.launchermenu"
+}

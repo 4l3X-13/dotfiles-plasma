@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=ketsa-Dark
+X-KDE-PluginInfo-Category=Plasma Look And Feel
+X-KDE-PluginInfo-EnabledByDefault=true
+X-KDE-PluginInfo-Author=zayronxio
+X-KDE-PluginInfo-Email=zayronxio@hotmail.com
+X-KDE-PluginInfo-License=GPL3.0
+X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Name=ketsa-Dark
+X-KDE-fallbackPackage=org.kde.breeze.desktop
+
+X-KPackage-Dependencies=kns://plasma-themes.knsrc/api.kde-look.org/1980674,kns://aurorae.knsrc/api.kde-look.org/1852651,kns://wallpaper.knsrc/api.kde-look.org/1969724,kns://wallpaper.knsrc/api.kde-look.org/1998177,kns://icons.knsrc/api.kde-look.org/1214846,kns://icons.knsrc/api.kde-look.org/1955483,kns://plasmoids.knsrc/api.kde-look.org/1473016,kns://plasmoids.knsrc/api.kde-look.org/1386465,kns://plasmoids.knsrc/api.kde-look.org/1295376,kns://plasmoids.knsrc/api.kde-look.org/1916655,kns://plasmoids.knsrc/api.kde-look.org/1402942,kns://wallpaper.knsrc/api.kde-look.org/2085749,kns://sddmtheme.knsrc/api.kde-look.org/2091572,kns://plasmoids.knsrc/api.kde-look.org/2113353
